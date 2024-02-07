@@ -48,9 +48,9 @@ Asynchronous Programming when the game uses async and await to get new random qu
 
 **Original Wireframe Sketch:**
 
-<img src= "https://github.com/ashleysally00/module-2-js-final-project-ashley-rice/blob/main/WireframeSketch.png" width="100" alt="simple sketch using rectangles to represent game ui">
+<img src= "https://github.com/ashleysally00/module-2-js-final-project-ashley-rice/blob/main/WireframeSketch.png" width="250" alt="simple sketch using rectangles to represent game ui">
 
-**Changed it to look like this:**
+**I changed it to look like this:**
 <img src= "https://github.com/ashleysally00/module-2-js-final-project-ashley-rice/blob/main/LetsGo.png" width="600" alt="red car driving along highway beside mountains">
 
 - If I had more time my first stretch goal would be to make the car infinitely scroll but seem like it's speeding up or slowing down based on the player's speed at submitting an accurate quote
