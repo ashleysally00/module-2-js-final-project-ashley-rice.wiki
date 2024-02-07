@@ -51,7 +51,7 @@ Asynchronous Programming when the game uses async and await to get new random qu
 ![Alt text](WireframeSketch.png)
 
 **Changed it to look like this:**
-![car on highway and mountains in background](https://github.com/ashleysally00/module-2-js-final-project-ashley-rice/blob/main/LetsGo.png)
+<img src= "https://github.com/ashleysally00/module-2-js-final-project-ashley-rice/blob/main/LetsGo.png" width="600">
 
 - If I had more time my first stretch goal would be to make the car infinitely scroll but seem like it's speeding up or slowing down based on the player's speed at submitting an accurate quote
 
