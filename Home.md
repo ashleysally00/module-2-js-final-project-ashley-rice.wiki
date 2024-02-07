@@ -48,7 +48,7 @@ Asynchronous Programming when the game uses async and await to get new random qu
 
 **Original Wireframe Sketch:**
 
-<img src= "https://github.com/ashleysally00/module-2-js-final-project-ashley-rice/blob/main/WireframeSketch.png" width="250" alt="simple sketch using rectangles to represent game ui">
+<img src= "https://github.com/ashleysally00/module-2-js-final-project-ashley-rice/blob/main/WireframeSketch.png" width="180" alt="simple sketch using rectangles to represent game ui">
 
 **I changed it to look like this:**
 <img src= "https://github.com/ashleysally00/module-2-js-final-project-ashley-rice/blob/main/LetsGo.png" width="600" alt="red car driving along highway beside mountains">
