@@ -53,6 +53,6 @@ Asynchronous Programming when the game uses async and await to get new random qu
 **I changed it to look like this:**
 <img src= "https://github.com/ashleysally00/module-2-js-final-project-ashley-rice/blob/main/LetsGo.png" width="600" alt="red car driving along highway beside mountains">
 
-- If I had more time my first stretch goal would be to make the car infinitely scroll but seem like it's speeding up or slowing down based on the player's speed at submitting an accurate quote
+- If I had more time my first stretch goal would be to make the road and mountains in the background infinitely scroll using parallax scrolling so it seems like the car keeps going and doesn't get to the right side of the screen 
 
-- My second stretch goal would be to add some short words that pop up every now and then so you can answer quickly and speed up faster to make things more exciting
+- My second stretch goal would be to add some short words that pop up every now and then so you can answer quickly and speed up faster to make things more exciting or to turn the quotes into a road trip story
