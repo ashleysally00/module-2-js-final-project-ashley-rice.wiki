@@ -1,4 +1,4 @@
-
+![car on highway and mountains in background](https://github.com/ashleysally00/module-2-js-final-project-ashley-rice/blob/main/LetsGo.png)
 # Minimum Viable Product Outline
 
 - **Outline for the MVP (Final Project)**
