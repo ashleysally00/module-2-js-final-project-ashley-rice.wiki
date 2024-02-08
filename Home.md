@@ -33,9 +33,9 @@
 **My functional outline just built on the above to spin it like this:**
 
 1.  Find how to make WPM speed the car up
-1.  The best way to calculate WPM based on what I want to do with it and the car
+1.  Decide the best way to calculate WPM based on what I want to do with it and the car
 1.  Find how to make the car go right
-1.  Find how to factor the speed
+1.  Factor its speed into your calculation
 1.  Find out what happens when a sprite hits the right side of the screen and what to do about it
 
 **The paradigms included in my game:**
